@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Claude IA à 0 FCFA — Guide Complet des LLMs Gratuits</title>
+<meta name="description" content="Le guide complet pour utiliser Claude, Gemini, OpenCode et tous les LLMs gratuitement — pour élèves, développeurs et professionnels."/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="prog"></div>
+<canvas id="particles"></canvas>
+<button id="tog" title="Thème">🖥️</button>
+
+<nav id="snav">
+  <div class="sd active" data-t="hero" data-l="Accueil"></div>
+  <div class="sd" data-t="intro" data-l="Introduction"></div>
+  <div class="sd" data-t="bases" data-l="Les LLMs"></div>
+  <div class="sd" data-t="eleves" data-l="Élèves"></div>
+  <div class="sd" data-t="devs" data-l="Développeurs"></div>
+  <div class="sd" data-t="pros" data-l="Professionnels"></div>
+  <div class="sd" data-t="compare" data-l="Comparatif"></div>
+  <div class="sd" data-t="astuces" data-l="Astuces"></div>
+  <div class="sd" data-t="futur" data-l="Le Futur"></div>
+  <div class="sd" data-t="foot" data-l="PDF"></div>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section id="hero">
+  <div class="hero-eyebrow">Guide Premium · Édition 2025</div>
+  <h1 class="hero-title">Claude IA</h1>
+  <div class="hero-price">à 0 FCFA</div>
+  <p class="hero-sub">Le guide complet pour maîtriser Claude, Gemini, OpenCode et tous les grands modèles de langage — <strong>gratuitement</strong> — quel que soit ton profil.</p>
+  <div class="hero-pills">
+    <span class="pill c">Claude Sonnet</span>
+    <span class="pill p">Gemini 2.5</span>
+    <span class="pill g">OpenCode</span>
+    <span class="pill a">Ollama</span>
+    <span class="pill c">Groq</span>
+    <span class="pill p">Mistral</span>
+    <span class="pill g">HuggingFace</span>
+    <span class="pill a">Perplexity</span>
+  </div>
+  <a class="hero-cta" data-s="intro" href="#intro">🚀 Commencer la lecture</a>
+  <div class="scroll-hint"><span>Défiler</span><span>↓</span></div>
+</section>
+
+<!-- ══════════════ INTRO ══════════════ -->
+<section id="intro">
+<div class="page">
+  <div class="part-label reveal">Prologue</div>
+  <h2 class="ch-title reveal">L'IA gratuite <span class="hl-c">existe vraiment.</span><br>Tu ne le savais pas encore.</h2>
+  <p class="ch-intro reveal">En 2025, les modèles d'intelligence artificielle les plus puissants au monde sont accessibles gratuitement — depuis n'importe quel smartphone, sans carte bancaire, sans abonnement. Ce guide te montre exactement comment.</p>
+
+  <div class="body-text reveal">
+    <p>En 2023, ChatGPT a explosé sur la scène mondiale. Depuis, une guerre des modèles d'IA s'est déclenchée entre les plus grands groupes technologiques de la planète : Anthropic (Claude), Google (Gemini), Meta (LLaMA), Mistral AI, xAI (Grok), et des dizaines d'autres acteurs open-source.</p>
+    <p>Le résultat ? Cette compétition féroce a forcé chaque acteur à proposer des niveaux gratuits toujours plus généreux pour attirer les utilisateurs. Ce qui était payant hier est gratuit aujourd'hui. Ce qui coûtait 20$/mois est désormais accessible sans bourse délier.</p>
+    <p>Mais voilà le problème : <strong>la plupart des gens ne savent pas où chercher, ni comment utiliser ces outils efficacement selon leur profil.</strong> Un élève n'a pas les mêmes besoins qu'un développeur. Un entrepreneur n'utilisera pas les mêmes outils qu'un chercheur.</p>
+    <p>Ce guide est structuré pour toi, quel que soit ton profil. Chaque chapitre t'apporte les outils, les liens, et les méthodes adaptées à tes besoins spécifiques — le tout à 0 FCFA.</p>
+  </div>
+
+  <div class="box tip reveal">
+    <span class="box-icon">⚡</span>
+    <div class="box-body">
+      <h4>Ce que tu vas apprendre</h4>
+      <p>Quel outil utiliser selon ton profil · Comment maximiser les quotas gratuits · Les alternatives open-source qui s'exécutent hors-ligne · Les astuces des power users pour ne jamais payer · Le futur de l'accès gratuit à l'IA.</p>
+    </div>
+  </div>
+
+  <div class="quote reveal">
+    <p class="quote-text">L'intelligence artificielle sera la plus grande transformation technologique depuis Internet. Et comme Internet, elle finira par être accessible à tous — gratuitement.</p>
+    <p class="quote-src">— Sam Altman, CEO OpenAI</p>
+  </div>
+</div>
+</section>
+
+<div class="div reveal"><span>✦</span></div>
+
+<!-- ══════════════ BASES ══════════════ -->
+<section id="bases">
+<div class="page">
+  <div class="part-label reveal">Chapitre 1</div>
+  <h2 class="ch-title reveal">C'est quoi un <span class="hl-p">LLM</span> ?<br>Le minimum à savoir.</h2>
+  <p class="ch-intro reveal">Avant de choisir ton outil, il faut comprendre ce que sont ces modèles, comment ils fonctionnent, et pourquoi certains sont gratuits et d'autres pas.</p>
+
+  <div class="body-text reveal">
+    <p>Un <strong>LLM (Large Language Model)</strong> — ou Grand Modèle de Langage — est un système d'intelligence artificielle entraîné sur des milliards de textes : livres, articles, code, forums, Wikipedia... Il apprend les patterns du langage humain et peut générer du texte, répondre à des questions, traduire, coder, résumer, analyser.</p>
+    <p>Quand tu parles à Claude, Gemini ou ChatGPT, tu interagis avec un LLM via une interface de chat. En coulisse, ton message (le "prompt") est transformé en vecteurs mathématiques, traité par des milliards de paramètres, et une réponse est générée token par token.</p>
+  </div>
+
+  <div class="card cyan reveal">
+    <h3 style="color:var(--cyan)">🧠 Les 3 types de modèles que tu rencontreras</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h4>Modèles propriétaires (cloud)</h4>
+          <p>Claude (Anthropic), Gemini (Google), GPT-4 (OpenAI). Très puissants, hébergés sur des serveurs distants. Gratuits avec des limites de quotas journaliers, payants pour plus.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h4>Modèles open-source (cloud)</h4>
+          <p>LLaMA (Meta), Mistral, Qwen, Gemma. Code source public, hébergés sur des plateformes comme HuggingFace ou Groq. Souvent entièrement gratuits et très performants.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h4>Modèles locaux (sur ton appareil)</h4>
+          <p>Via Ollama, LM Studio. Tu télécharges le modèle et il tourne sur ton ordinateur. 100% gratuit, 100% privé, pas besoin d'Internet. Nécessite au moins 8GB de RAM.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="box info reveal">
+    <span class="box-icon">💡</span>
+    <div class="box-body">
+      <h4>Pourquoi c'est gratuit ?</h4>
+      <p>Les entreprises IA investissent des centaines de millions de dollars pour attirer des utilisateurs et collecter des données d'usage. La version gratuite est leur stratégie d'acquisition : tu essaies, tu aimes, tu paies (ou pas). Profites-en tant que ça dure.</p>
+    </div>
+  </div>
+
+  <div class="body-text reveal">
+    <p><strong>Ce qui différencie les modèles entre eux :</strong> la taille du contexte (combien de texte ils peuvent lire en une fois), la vitesse de réponse, les capacités de raisonnement, la connaissance du code, et la date limite de leurs données d'entraînement.</p>
+    <p>En 2025, les meilleurs modèles gratuits rivalisent avec ce qui était le top du marché payant il y a 18 mois. La progression est exponentielle.</p>
+  </div>
+</div>
+</section>
+
+<div class="div reveal"><span>✦</span></div>
+
+<!-- ══════════════ ÉLÈVES ══════════════ -->
+<section id="eleves">
+<div class="page">
+  <div class="part-label reveal">Chapitre 2</div>
+  <div class="persona-header reveal">
+    <div class="persona-icon eleve">🎓</div>
+    <div><div class="persona-title">Pour les <span style="color:var(--cyan)">Élèves</span></div><div class="persona-sub">Lycéens, étudiants, autodidactes</div></div>
+  </div>
+  <p class="ch-intro reveal">Tu as des cours à réviser, des dissertations à rédiger, des maths à comprendre, des langues à apprendre. L'IA peut être ton tuteur personnel disponible 24h/24 — sans payer un centime.</p>
+
+  <div class="body-text reveal">
+    <p>L'erreur que font la plupart des élèves : ils utilisent l'IA pour <em>faire à leur place</em> au lieu de l'utiliser pour <em>comprendre mieux</em>. Un élève qui demande "Écris ma dissertation" rate l'opportunité. Celui qui demande "Explique-moi ce concept avec 3 exemples concrets" gagne en compréhension ce que l'autre perd en apprentissage.</p>
+  </div>
+
+  <div class="tool-grid reveal">
+    <div class="tool-card tc">
+      <div class="tool-name">Claude.ai</div>
+      <div class="tool-badge badge-freemium">Freemium</div>
+      <div class="tool-desc">Le meilleur pour les dissertations, analyses littéraires et explications approfondies. Raisonnement exceptionnel, réponses très structurées. Version gratuite généreuse.</div>
+      <div class="tool-stats"><span class="stat-chip">claude.ai</span><span class="stat-chip">Contexte 200K</span><span class="stat-chip">FR ✓</span></div>
+      <a class="tool-url" href="https://claude.ai" target="_blank">→ claude.ai</a>
+    </div>
+    <div class="tool-card tg">
+      <div class="tool-name">Google Gemini</div>
+      <div class="tool-badge badge-free">100% Gratuit</div>
+      <div class="tool-desc">Intégré à Google Workspace (Docs, Drive). Idéal pour la recherche, les résumés de PDF, et les questions avec sources. Gemini 2.5 Flash est impressionnant.</div>
+      <div class="tool-stats"><span class="stat-chip">gemini.google.com</span><span class="stat-chip">Images ✓</span><span class="stat-chip">Web ✓</span></div>
+      <a class="tool-url" href="https://gemini.google.com" target="_blank">→ gemini.google.com</a>
+    </div>
+    <div class="tool-card tp">
+      <div class="tool-name">Perplexity AI</div>
+      <div class="tool-badge badge-freemium">Freemium</div>
+      <div class="tool-desc">Le Google intelligent. Répond à tes questions avec des sources citées et vérifiables. Parfait pour les recherches documentaires, bibliographies et veille.</div>
+      <div class="tool-stats"><span class="stat-chip">perplexity.ai</span><span class="stat-chip">Sources ✓</span><span class="stat-chip">Temps réel ✓</span></div>
+      <a class="tool-url" href="https://perplexity.ai" target="_blank">→ perplexity.ai</a>
+    </div>
+    <div class="tool-card ta">
+      <div class="tool-name">NotebookLM</div>
+      <div class="tool-badge badge-free">100% Gratuit</div>
+      <div class="tool-desc">Par Google. Tu charges tes cours (PDF, slides) et tu poses des questions dessus. Génère des podcasts audio de tes révisions. Outil révolutionnaire pour étudier.</div>
+      <div class="tool-stats"><span class="stat-chip">notebooklm.google</span><span class="stat-chip">PDF ✓</span><span class="stat-chip">Audio ✓</span></div>
+      <a class="tool-url" href="https://notebooklm.google" target="_blank">→ notebooklm.google</a>
+    </div>
+    <div class="tool-card tc">
+      <div class="tool-name">Khanmigo (Khan Academy)</div>
+      <div class="tool-badge badge-free">Gratuit</div>
+      <div class="tool-desc">IA de Khan Academy spécialisée en pédagogie. Ne donne pas les réponses — guide par questions socratiques. Exceptionnel pour les maths et les sciences.</div>
+      <div class="tool-stats"><span class="stat-chip">khanacademy.org</span><span class="stat-chip">Maths ✓</span><span class="stat-chip">Socratique ✓</span></div>
+      <a class="tool-url" href="https://www.khanacademy.org" target="_blank">→ khanacademy.org</a>
+    </div>
+    <div class="tool-card tg">
+      <div class="tool-name">Mistral Le Chat</div>
+      <div class="tool-badge badge-free">100% Gratuit</div>
+      <div class="tool-desc">Modèle français open-source. Très bon en français, rapide, sans restriction de compte. Idéal pour les lycéens francophones. Mistral Large disponible gratuitement.</div>
+      <div class="tool-stats"><span class="stat-chip">chat.mistral.ai</span><span class="stat-chip">Français ✓✓</span><span class="stat-chip">Rapide ✓</span></div>
+      <a class="tool-url" href="https://chat.mistral.ai" target="_blank">→ chat.mistral.ai</a>
+    </div>
+  </div>
+
+  <div class="card cyan reveal">
+    <h3 style="color:var(--cyan)">📚 5 usages concrets pour l'élève</h3>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Réviser un chapitre entier en 20 minutes</h4><p>Colle ton cours dans Claude et demande : <em>"Fais-moi un résumé structuré avec les 10 points clés, puis génère 15 questions de QCM pour me tester."</em></p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h4>Débloquer une incompréhension en maths</h4><p>Prends une photo de l'exercice, envoie-la à Gemini et demande : <em>"Explique-moi chaque étape de résolution comme si j'avais 15 ans."</em></p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Améliorer une rédaction</h4><p>Colle ta dissertation dans Claude : <em>"Analyse ma rédaction : structure, argumentation, style. Donne des suggestions d'amélioration concrètes sans réécrire à ma place."</em></p></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-body"><h4>Créer des fiches de révision audio</h4><p>Charge tes cours sur NotebookLM → génère un podcast de révision → écoute pendant tes trajets. Révise sans ouvrir un livre.</p></div></div>
+      <div class="step"><div class="step-num">5</div><div class="step-body"><h4>Apprendre une langue étrangère</h4><p>Demande à Claude de jouer un personnage natif anglais/espagnol et d'avoir une conversation avec toi en corrigeant tes erreurs en temps réel.</p></div></div>
+    </div>
+  </div>
+
+  <div class="box warn reveal">
+    <span class="box-icon">⚠️</span>
+    <div class="box-body">
+      <h4>Ce qu'il ne faut PAS faire</h4>
+      <p>Copier-coller les réponses de l'IA sans comprendre. Les enseignants repèrent de plus en plus le style IA. Et surtout, tu te prives de l'apprentissage réel. Utilise l'IA comme un tuteur, pas comme un copieur.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="div reveal"><span>✦</span></div>
+
+<!-- ══════════════ DEVS ══════════════ -->
+<section id="devs">
+<div class="page">
+  <div class="part-label reveal">Chapitre 3</div>
+  <div class="persona-header reveal">
+    <div class="persona-icon dev">💻</div>
+    <div><div class="persona-title">Pour les <span style="color:var(--purple)">Développeurs</span></div><div class="persona-sub">Programmeurs, étudiants en info, freelances tech</div></div>
+  </div>
+  <p class="ch-intro reveal">Le développement logiciel est le domaine où l'IA gratuite crée le plus de valeur. Des outils comme OpenCode, Claude, et Gemini peuvent multiplier ta productivité par 3 à 10x — sans payer.</p>
+
+  <div class="tool-grid reveal">
+    <div class="tool-card tp">
+      <div class="tool-name">OpenCode</div>
+      <div class="tool-badge badge-free">100% Gratuit</div>
+      <div class="tool-desc">Agent de code IA dans le terminal. Lit ton code, exécute des commandes, corrige des bugs, génère des fichiers. Utilise Claude ou Gemini en arrière-plan. Le futur du développement.</div>
+      <div class="tool-stats"><span class="stat-chip">opencode.ai</span><span class="stat-chip">CLI ✓</span><span class="stat-chip">Agents ✓</span></div>
+      <a class="tool-url" href="https://opencode.ai" target="_blank">→ opencode.ai</a>
+    </div>
+    <div class="tool-card tc">
+      <div class="tool-name">Claude API (Free Tier)</div>
+      <div class="tool-badge badge-freemium">Freemium</div>
+      <div class="tool-desc">Accès API à Claude Haiku et Sonnet avec crédits gratuits à l'inscription. Parfait pour prototyper des apps IA, des bots, des pipelines de traitement de texte.</div>
+      <div class="tool-stats"><span class="stat-chip">console.anthropic.com</span><span class="stat-chip">API ✓</span><span class="stat-chip">Haiku free</span></div>
+      <a class="tool-url" href="https://console.anthropic.com" target="_blank">→ console.anthropic.com</a>
+    </div>
+    <div class="tool-card tg">
+      <div class="tool-name">Gemini API (Google AI Studio)</div>
+      <div class="tool-badge badge-free">100% Gratuit</div>
+      <div class="tool-desc">Gemini 2.5 Flash via API : 1500 requêtes/jour GRATUITES. Contexte 1M tokens. Multimodal (texte, image, audio, vidéo). Le meilleur rapport qualité/prix du marché.</div>
+      <div class="tool-stats"><span class="stat-chip">aistudio.google.com</span><span class="stat-chip">1500 req/j</span><span class="stat-chip">1M tokens</span></div>
+      <a class="tool-url" href="https://aistudio.google.com" target="_blank">→ aistudio.google.com</a>
+    </div>
+    <div class="tool-card ta">
+      <div class="tool-name">Groq (LPU Cloud)</div>
+      <div class="tool-badge badge-free">100% Gratuit</div>
+      <div class="tool-desc">Inférence ultra-rapide (500+ tokens/sec) sur LLaMA, Mixtral, Gemma. API gratuite très généreuse. Idéal pour les apps qui nécessitent de la vitesse en temps réel.</div>
+      <div class="tool-stats"><span class="stat-chip">console.groq.com</span><span class="stat-chip">500 tok/s</span><span class="stat-chip">API gratuite</span></div>
+      <a class="tool-url" href="https://console.groq.com" target="_blank">→ console.groq.com</a>
+    </div>
+    <div class="tool-card tp">
+      <div class="tool-name">Ollama (Local)</div>
+      <div class="tool-badge badge-open">Open Source</div>
+      <div class="tool-desc">Exécute LLaMA 3, Gemma, Mistral, Phi-3 sur ton propre ordinateur. Zéro cloud, zéro abonnement, zéro connexion Internet. API compatible OpenAI.</div>
+      <div class="tool-stats"><span class="stat-chip">ollama.com</span><span class="stat-chip">Local ✓</span><span class="stat-chip">8GB RAM min</span></div>
+      <a class="tool-url" href="https://ollama.com" target="_blank">→ ollama.com</a>
+    </div>
+    <div class="tool-card tc">
+      <div class="tool-name">HuggingFace Spaces</div>
+      <div class="tool-badge badge-free">100% Gratuit</div>
+      <div class="tool-desc">La GitHub des modèles IA. Des milliers de modèles testables en ligne, des Spaces déployables gratuitement. Hébergement d'apps ML sans infrastructure.</div>
+      <div class="tool-stats"><span class="stat-chip">huggingface.co</span><span class="stat-chip">100K+ modèles</span><span class="stat-chip">Deploy ✓</span></div>
+      <a class="tool-url" href="https://huggingface.co" target="_blank">→ huggingface.co</a>
+    </div>
+  </div>
+
+  <div class="card purple reveal">
+    <h3 style="color:var(--purple)">⚙️ OpenCode : l'agent IA dans ton terminal</h3>
+    <div class="body-text" style="margin-bottom:16px;">
+      <p>OpenCode est un agent de développement qui s'exécute dans ton terminal. Il peut lire, écrire et modifier des fichiers, exécuter des commandes shell, déboguer ton code, et même déployer des applications — tout ça via une conversation en langage naturel.</p>
+    </div>
+    <div class="code-block">
+<span class="comment"># Installation</span>
+npm install -g opencode
+
+<span class="comment"># Lancer dans ton projet</span>
+<span class="key">opencode</span>
+
+<span class="comment"># Exemples de commandes</span>
+<span class="val">"Crée une API REST Express avec authentification JWT"</span>
+<span class="val">"Corrige tous les bugs dans mon fichier server.js"</span>
+<span class="val">"Génère les tests unitaires pour mon service users"</span>
+<span class="val">"Refactorise ce composant React pour qu'il soit plus performant"</span>
+    </div>
+    <div class="box pro" style="margin-top:16px;">
+      <span class="box-icon">🔥</span>
+      <div class="box-body"><h4>Astuce pro</h4><p>OpenCode peut utiliser <strong>Claude Sonnet 4.5</strong> ou <strong>Gemini 2.5 Pro</strong> gratuitement via leurs niveaux gratuits respectifs. Configure le modèle dans les settings pour alterner et ne jamais manquer de crédits.</p></div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>🏗️ Stack IA gratuite recommandée pour développeurs</h3>
+    <div class="steps" style="margin-top:16px;">
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Développement quotidien</h4><p>OpenCode (agent) + Claude.ai (conversations) + GitHub Copilot Free Tier (autocomplétion VSCode)</p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h4>API pour tes projets</h4><p>Gemini API (1500 req/j gratuits) + Groq API (ultra-rapide) + HuggingFace Inference (modèles spécialisés)</p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Quand tu veux 100% local</h4><p>Ollama + LLaMA 3.2 (3B pour les machines légères, 70B pour les puissantes) → aucune dépendance cloud</p></div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="div reveal"><span>✦</span></div>
+
+<!-- ══════════════ PROFESSIONNELS ══════════════ -->
+<section id="pros">
+<div class="page">
+  <div class="part-label reveal">Chapitre 4</div>
+  <div class="persona-header reveal">
+    <div class="persona-icon pro">🚀</div>
+    <div><div class="persona-title">Pour les <span style="color:var(--green)">Professionnels</span></div><div class="persona-sub">Entrepreneurs, créatifs, marketeurs, managers</div></div>
+  </div>
+  <p class="ch-intro reveal">Tu n'as pas besoin de coder pour tirer profit de l'IA. Des outils gratuits existent pour automatiser ta rédaction, ta gestion, ton marketing, et ta créativité — sans budget.</p>
+
+  <div class="body-text reveal">
+    <p>Pour un professionnel, l'IA gratuite représente un avantage concurrentiel immédiat. Pendant que tes concurrents paient des rédacteurs, des graphistes ou des consultants, tu peux produire le même volume de travail avec des outils gratuits — si tu sais les utiliser correctement.</p>
+  </div>
+
+  <div class="tool-grid reveal">
+    <div class="tool-card tg">
+      <div class="tool-name">Claude.ai (Rédaction)</div>
+      <div class="tool-badge badge-freemium">Freemium</div>
+      <div class="tool-desc">Emails professionnels, posts LinkedIn, articles de blog, scripts vidéo, présentations. Le meilleur LLM pour la qualité rédactionnelle en français.</div>
+      <div class="tool-stats"><span class="stat-chip">claude.ai</span><span class="stat-chip">Long format ✓</span></div>
+      <a class="tool-url" href="https://claude.ai" target="_blank">→ claude.ai</a>
+    </div>
+    <div class="tool-card tc">
+      <div class="tool-name">Gemini + Google Workspace</div>
+      <div class="tool-badge badge-free">Gratuit</div>
+      <div class="tool-desc">IA directement dans Google Docs, Sheets, Gmail, Meet. Résume des réunions, rédige des rapports, analyse des données dans des tableurs. Intégré et gratuit.</div>
+      <div class="tool-stats"><span class="stat-chip">workspace.google.com</span><span class="stat-chip">Office ✓</span></div>
+      <a class="tool-url" href="https://workspace.google.com" target="_blank">→ workspace.google.com</a>
+    </div>
+    <div class="tool-card tp">
+      <div class="tool-name">Canva AI</div>
+      <div class="tool-badge badge-freemium">Freemium</div>
+      <div class="tool-desc">Génération d'images, suppression de fond, Magic Write (rédaction IA), présentation automatique. Outil de design avec IA intégrée, niveau gratuit très complet.</div>
+      <div class="tool-stats"><span class="stat-chip">canva.com</span><span class="stat-chip">Images ✓</span><span class="stat-chip">Designs ✓</span></div>
+      <a class="tool-url" href="https://canva.com" target="_blank">→ canva.com</a>
+    </div>
+    <div class="tool-card ta">
+      <div class="tool-name">Gamma.app</div>
+      <div class="tool-badge badge-freemium">Freemium</div>
+      <div class="tool-desc">Génère des présentations PowerPoint complètes à partir d'un prompt. Design professionnel, contenu pertinent, en 30 secondes. Parfait pour les pitchs et rapports.</div>
+      <div class="tool-stats"><span class="stat-chip">gamma.app</span><span class="stat-chip">Slides ✓</span><span class="stat-chip">PDF ✓</span></div>
+      <a class="tool-url" href="https://gamma.app" target="_blank">→ gamma.app</a>
+    </div>
+    <div class="tool-card tg">
+      <div class="tool-name">Otter.ai</div>
+      <div class="tool-badge badge-freemium">Freemium</div>
+      <div class="tool-desc">Transcription et résumé automatique de réunions (Zoom, Teams, Meet). Identifie les locuteurs, génère des notes de réunion et les points d'action. Gratuit jusqu'à 300 min/mois.</div>
+      <div class="tool-stats"><span class="stat-chip">otter.ai</span><span class="stat-chip">Transcription ✓</span></div>
+      <a class="tool-url" href="https://otter.ai" target="_blank">→ otter.ai</a>
+    </div>
+    <div class="tool-card tc">
+      <div class="tool-name">Grok (xAI)</div>
+      <div class="tool-badge badge-free">Gratuit via X</div>
+      <div class="tool-desc">IA d'Elon Musk intégrée à X (Twitter). Accès temps réel aux tendances, idéal pour le marketing et la veille concurrentielle. Grok 3 disponible gratuitement.</div>
+      <div class="tool-stats"><span class="stat-chip">x.com/grok</span><span class="stat-chip">Temps réel ✓</span></div>
+      <a class="tool-url" href="https://x.com/i/grok" target="_blank">→ x.com/grok</a>
+    </div>
+  </div>
+
+  <div class="card green reveal">
+    <h3 style="color:var(--green)">💼 5 workflows pro avec l'IA gratuite</h3>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Créer 30 posts LinkedIn en 1 heure</h4><p>Donne à Claude ton domaine d'expertise et tes 5 sujets préférés. Demande 30 posts structurés avec hooks accrocheurs, corps et CTA. Planifie avec Buffer (gratuit).</p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h4>Rédiger une proposition commerciale complète</h4><p>Décris ton client, son problème et ta solution à Claude. Obtiens une proposition de 3 pages avec contexte, offre, tarification et conditions — en 5 minutes.</p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Analyser des données dans Google Sheets</h4><p>Active Gemini dans Sheets → charge tes données de ventes → demande des analyses, tendances et visualisations. Un analyste BI en quelques clics.</p></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-body"><h4>Créer une fiche produit qui vend</h4><p>Fournis à Claude les caractéristiques de ton produit + ta cible. Demande une fiche produit avec titre accrocheur, bénéfices, objections réfutées et CTA fort.</p></div></div>
+      <div class="step"><div class="step-num">5</div><div class="step-body"><h4>Traduire et adapter pour un marché international</h4><p>Claude traduit en conservant le ton et les nuances culturelles. Bien supérieur à Google Translate pour le contenu marketing et commercial.</p></div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="div reveal"><span>✦</span></div>
+
+<!-- ══════════════ COMPARATIF ══════════════ -->
+<section id="compare">
+<div class="page">
+  <div class="part-label reveal">Chapitre 5</div>
+  <h2 class="ch-title reveal">Comparatif <span class="hl-c">complet</span><br>Quel outil pour quoi ?</h2>
+  <p class="ch-intro reveal">Tableau récapitulatif de tous les outils couverts dans ce guide — leur gratuit réel, leurs limites, et le cas d'usage idéal pour chacun.</p>
+
+  <div class="reveal" style="overflow-x:auto;">
+    <table class="comp-table">
+      <thead>
+        <tr>
+          <th>Outil</th>
+          <th>Gratuit ?</th>
+          <th>Limite gratuit</th>
+          <th>Élèves</th>
+          <th>Devs</th>
+          <th>Pros</th>
+          <th>Français</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="tool-n">Claude.ai</td><td><span class="partial">Freemium</span></td><td>~20 msg/j</td><td class="yes">★★★</td><td class="yes">★★★</td><td class="yes">★★★</td><td class="yes">★★★</td></tr>
+        <tr><td class="tool-n">Gemini</td><td><span class="yes">Gratuit</span></td><td>Illimité</td><td class="yes">★★★</td><td class="yes">★★☆</td><td class="yes">★★★</td><td class="yes">★★☆</td></tr>
+        <tr><td class="tool-n">Mistral Le Chat</td><td><span class="yes">Gratuit</span></td><td>Illimité</td><td class="yes">★★★</td><td class="yes">★★☆</td><td class="yes">★★☆</td><td class="yes">★★★</td></tr>
+        <tr><td class="tool-n">Perplexity</td><td><span class="partial">Freemium</span></td><td>5 Pro/j</td><td class="yes">★★★</td><td class="partial">★☆☆</td><td class="yes">★★☆</td><td class="partial">★★☆</td></tr>
+        <tr><td class="tool-n">NotebookLM</td><td><span class="yes">Gratuit</span></td><td>Illimité</td><td class="yes">★★★</td><td class="partial">★☆☆</td><td class="partial">★★☆</td><td class="partial">★★☆</td></tr>
+        <tr><td class="tool-n">OpenCode</td><td><span class="yes">Gratuit</span></td><td>Selon modèle</td><td class="no">—</td><td class="yes">★★★</td><td class="partial">★☆☆</td><td class="yes">★★★</td></tr>
+        <tr><td class="tool-n">Gemini API</td><td><span class="yes">Gratuit</span></td><td>1500 req/j</td><td class="no">—</td><td class="yes">★★★</td><td class="partial">★☆☆</td><td class="yes">★★☆</td></tr>
+        <tr><td class="tool-n">Groq</td><td><span class="yes">Gratuit</span></td><td>Généreux</td><td class="no">—</td><td class="yes">★★★</td><td class="no">—</td><td class="partial">★★☆</td></tr>
+        <tr><td class="tool-n">Ollama (local)</td><td><span class="yes">Gratuit</span></td><td>Illimité</td><td class="partial">★☆☆</td><td class="yes">★★★</td><td class="partial">★☆☆</td><td class="yes">★★☆</td></tr>
+        <tr><td class="tool-n">HuggingFace</td><td><span class="yes">Gratuit</span></td><td>Limité serveurs</td><td class="no">—</td><td class="yes">★★★</td><td class="no">—</td><td class="yes">★★☆</td></tr>
+        <tr><td class="tool-n">Grok (X)</td><td><span class="yes">Gratuit</span></td><td>Avec compte X</td><td class="partial">★★☆</td><td class="partial">★★☆</td><td class="yes">★★★</td><td class="partial">★★☆</td></tr>
+        <tr><td class="tool-n">Canva AI</td><td><span class="partial">Freemium</span></td><td>Crédits limités</td><td class="partial">★★☆</td><td class="no">—</td><td class="yes">★★★</td><td class="yes">★★★</td></tr>
+        <tr><td class="tool-n">Gamma.app</td><td><span class="partial">Freemium</span></td><td>10 decks/mois</td><td class="yes">★★☆</td><td class="no">—</td><td class="yes">★★★</td><td class="yes">★★☆</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="box tip reveal" style="margin-top:28px;">
+    <span class="box-icon">🏆</span>
+    <div class="box-body">
+      <h4>Le verdict 2025</h4>
+      <p><strong>Meilleur gratuit global :</strong> Gemini (illimité, multimodal, intégré Google) · <strong>Meilleur raisonnement :</strong> Claude · <strong>Meilleur pour les devs :</strong> OpenCode + Gemini API · <strong>Meilleur en français :</strong> Mistral · <strong>Meilleur hors-ligne :</strong> Ollama</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="div reveal"><span>✦</span></div>
+
+<!-- ══════════════ ASTUCES ══════════════ -->
+<section id="astuces">
+<div class="page">
+  <div class="part-label reveal">Chapitre 6</div>
+  <h2 class="ch-title reveal">Les astuces des <span class="hl-a">power users</span><br>Ne jamais manquer de crédits.</h2>
+  <p class="ch-intro reveal">Les utilisateurs avancés ont développé des stratégies pour utiliser l'IA gratuite à 100% de sa capacité sans jamais atteindre les limites. Voici leurs secrets.</p>
+
+  <div class="card amber reveal">
+    <h3 style="color:var(--amber)">⚡ Stratégie 1 : La rotation des comptes</h3>
+    <div class="body-text" style="margin-top:12px;">
+      <p>Quand tu atteins la limite journalière d'un service, tu passes au suivant. Crée un planning de rotation : Claude le matin, Gemini l'après-midi, Mistral le soir. Tu n'es jamais bloqué.</p>
+    </div>
+    <div class="box tip" style="margin-top:12px;">
+      <span class="box-icon">💡</span>
+      <div class="box-body"><h4>Astuce email</h4><p>La plupart des services gratuits sont liés à un email. Avec Google, tu peux créer des alias (ton.email<strong>+alias1</strong>@gmail.com) qui arrivent dans la même boîte mais comptent comme des emails différents pour certains services.</p></div>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <h3>🎯 Stratégie 2 : L'art du prompt efficace</h3>
+    <div class="body-text" style="margin-top:12px;">
+      <p>Un bon prompt produit une réponse complète en un seul échange au lieu de 10 allers-retours. Chaque message compte dans tes quotas — optimise chaque prompt.</p>
+    </div>
+    <div class="code-block" style="margin-top:16px;">
+<span class="comment"># ❌ Prompt inefficace (nécessite 5 échanges)</span>
+<span class="val">"Écris un article sur le marketing"</span>
+
+<span class="comment"># ✅ Prompt power user (tout en un)</span>
+<span class="val">"Rédige un article de 800 mots sur le marketing digital pour
+PME africaines. Ton : professionnel mais accessible. Structure :
+accroche-problème / 3 stratégies concrètes avec exemples / CTA.
+Inclus des chiffres. Commence directement sans introduction."</span>
+    </div>
+  </div>
+
+  <div class="card cyan reveal">
+    <h3 style="color:var(--cyan)">🔄 Stratégie 3 : Combiner les modèles</h3>
+    <div class="steps" style="margin-top:16px;">
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Perplexity pour la recherche</h4><p>Collecte les faits, sources et données avec Perplexity (accès web temps réel).</p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h4>Claude pour la rédaction</h4><p>Colle les informations collectées dans Claude et demande-lui de rédiger le contenu final avec style.</p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Gemini pour la révision</h4><p>Passe le contenu final dans Gemini pour vérification factuelle et amélioration du style.</p></div></div>
+    </div>
+  </div>
+
+  <div class="tool-grid reveal">
+    <div class="tool-card ta">
+      <div class="tool-name">🌙 Travailler la nuit</div>
+      <div class="tool-desc">Les serveurs IA sont moins chargés entre minuit et 6h du matin. Les quotas se réinitialisent souvent à minuit UTC. Profite-en pour les gros travaux.</div>
+    </div>
+    <div class="tool-card tc">
+      <div class="tool-name">📋 Système de contexte sauvegardé</div>
+      <div class="tool-desc">Crée un fichier texte avec ton "contexte permanent" (qui tu es, ton projet, tes préférences). Colle-le au début de chaque nouvelle conversation pour gagner du temps.</div>
+    </div>
+    <div class="tool-card tg">
+      <div class="tool-name">🔗 Chaîner les outils</div>
+      <div class="tool-desc">Claude → génère le texte. Canva AI → en fait un visuel. Gamma → une présentation. Otter → transcrit ta réunion. Chaque outil fait ce qu'il fait le mieux.</div>
+    </div>
+    <div class="tool-card tp">
+      <div class="tool-name">💾 Ollama = illimité</div>
+      <div class="tool-desc">Quand tu as besoin d'un usage intensif (tâches répétitives, tests massifs), Ollama en local n'a aucune limite. Installe LLaMA 3.2 3B pour les machines standards.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="div reveal"><span>✦</span></div>
+
+<!-- ══════════════ FUTUR ══════════════ -->
+<section id="futur">
+<div class="page">
+  <div class="part-label reveal">Chapitre 7</div>
+  <h2 class="ch-title reveal">Le futur de <span class="hl-p">l'IA gratuite</span><br>Ce qui s'en vient.</h2>
+  <p class="ch-intro reveal">L'IA gratuite ne va pas disparaître — elle va s'améliorer. Voici les tendances qui vont transformer ce paysage dans les 12 à 24 prochains mois.</p>
+
+  <div class="body-text reveal">
+    <p>La guerre entre Anthropic, Google, Meta, Mistral et OpenAI n'est pas près de se terminer. Chaque nouveau modèle pousse les autres à améliorer leurs offres gratuites. Ce qui était payant hier est gratuit aujourd'hui — cette tendance va s'accélérer.</p>
+  </div>
+
+  <div class="tool-grid reveal">
+    <div class="tool-card tp">
+      <div class="tool-name">🧠 Modèles locaux plus puissants</div>
+      <div class="tool-desc">Dans 12 mois, des modèles comparables à GPT-4 tourneront sur n'importe quel laptop standard. La puissance du cloud sera dans ta poche, sans connexion requise.</div>
+    </div>
+    <div class="tool-card tc">
+      <div class="tool-name">🤖 Agents autonomes gratuits</div>
+      <div class="tool-desc">Des agents comme OpenCode vont se généraliser à tous les domaines : agents comptables, agents marketing, agents RH. Tout ça dans des versions gratuites accessibles.</div>
+    </div>
+    <div class="tool-card tg">
+      <div class="tool-name">📱 IA sur smartphone</div>
+      <div class="tool-desc">Apple Intelligence, Gemini Nano (déjà sur Android), Phi-3 (Microsoft) tournent déjà on-device. Dans 2 ans, une IA puissante sera native sur tous les smartphones.</div>
+    </div>
+    <div class="tool-card ta">
+      <div class="tool-name">🌍 IA en langues africaines</div>
+      <div class="tool-desc">Des projets comme Masakhane et les investissements de Google et Meta en langues africaines (Wolof, Swahili, Hausa, Yoruba) vont démocratiser l'accès dans nos langues maternelles.</div>
+    </div>
+  </div>
+
+  <div class="box info reveal">
+    <span class="box-icon">🔮</span>
+    <div class="box-body">
+      <h4>Ce que ça signifie pour toi</h4>
+      <p>Ceux qui apprennent à utiliser l'IA <em>aujourd'hui</em> seront ceux qui domineront leur domaine demain. La courbe d'apprentissage est encore basse. Dans 2 ans, ne pas maîtriser ces outils sera aussi pénalisant que de ne pas savoir utiliser un smartphone en 2015.</p>
+    </div>
+  </div>
+
+  <div class="quote reveal">
+    <p class="quote-text">L'IA ne va pas remplacer les humains. Les humains qui utilisent l'IA vont remplacer ceux qui ne l'utilisent pas.</p>
+    <p class="quote-src">— Karim Lakhani, Harvard Business School</p>
+  </div>
+
+  <div class="card purple reveal">
+    <h3 style="color:var(--purple)">📌 Ton plan d'action — Commence aujourd'hui</h3>
+    <div class="steps" style="margin-top:16px;">
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h4>Cette semaine</h4><p>Crée un compte sur Claude.ai, Gemini et Mistral Le Chat. Teste chacun avec une vraie tâche de ton quotidien.</p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h4>Ce mois</h4><p>Identifie les 3 tâches répétitives dans ta vie que l'IA peut automatiser. Mets en place un workflow avec les outils de ce guide.</p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h4>Dans 3 mois</h4><p>Si tu es développeur : installe Ollama + OpenCode. Si tu es pro : maîtrise Gemini Workspace. Si tu es élève : intègre NotebookLM dans tes révisions.</p></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-body"><h4>Dans 6 mois</h4><p>Partage ce que tu as appris. Deviens la personne de référence sur l'IA dans ton entourage. L'expertise en IA est une compétence rare qui se monnaie déjà très bien.</p></div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<section id="foot">
+  <div class="page">
+    <div class="quote reveal" style="background:var(--card);border:1px solid var(--border);border-radius:20px;">
+      <p class="quote-text" style="font-size:clamp(1rem,2vw,1.4rem);">L'intelligence artificielle est la chose la plus transformatrice que l'humanité ait jamais créée. Et aujourd'hui, elle est entre tes mains — gratuitement. Ce que tu en fais, c'est ton choix.</p>
+      <p class="quote-src">— La Boussole IA, 2025</p>
+    </div>
+  </div>
+  <div class="foot-title reveal">Exporte ce guide en PDF</div>
+  <p class="foot-sub reveal">Garde-le, partage-le, utilise-le comme référence.</p>
+  <button class="foot-btn reveal" id="btn-print">📄 Enregistrer en PDF</button>
+  <div class="print-box reveal">
+    <p><strong>Comment obtenir le PDF avec les couleurs :</strong></p>
+    <ol>
+      <li>Clique le bouton ou <strong>Cmd+P</strong> (Mac) / <strong>Ctrl+P</strong> (Windows)</li>
+      <li>Destination → <strong>Enregistrer en PDF</strong></li>
+      <li>Marges → <strong>Aucune</strong> · Format → <strong>A4</strong></li>
+      <li>Options → cocher <strong>Graphiques en arrière-plan</strong></li>
+      <li><strong>Enregistrer ✓</strong></li>
+    </ol>
+  </div>
+  <p class="foot-copy">© 2025 Claude IA à 0 FCFA · Tous droits réservés · Guide mis à jour régulièrement</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
